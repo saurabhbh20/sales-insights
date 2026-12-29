@@ -46,4 +46,4 @@ pytest
 
 ## Credits
 
-The dataset and the original idea come from the codebasics Sales Insights tutorial. The SQL, code, charts and findings in this repository are separate from the tutorial's. Built with the help of an AI coding assistant.
+The dataset and the original idea come from the codebasics Sales Insights tutorial. The SQL, code, charts and findings in this repository are separate from the tutorial's.
